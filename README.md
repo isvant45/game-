@@ -1,5 +1,16 @@
 # Bank Game
 
+[![Abrir en GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/isvant45/game-?quickstart=1)
+
+**[Jugar en el navegador](https://codespaces.new/isvant45/game-?quickstart=1)**
+
+Creá o reanudá tu Codespace. Si el juego no se abre automáticamente, entrá a **Puertos / Ports** y abrí el puerto **8321** en el navegador. Mantenelo privado. Para reiniciar el servidor usá `bash .devcontainer/start.sh` en la terminal.
+
+El primer inicio descarga [Bank Game de allpro244](https://github.com/allpro244/Bank-Game/tree/5a03e195b8bcd58faefbd62a88be132c6e6547aa) en la carpeta local `.bankgame` si faltan el motor o la interfaz. Las partidas se guardan en ese Codespace. Volvé al mismo entorno para continuar. Detenelo al terminar para ahorrar horas de uso. Si lo eliminás, perderás las partidas guardadas allí.
+
+---
+
+
 A deep, turn-based bank management simulation. You start with a $20 million
 community bank on a courthouse square in West Texas — one branch, three
 employees — and an open sandbox: grow into a money-center giant, stay small
