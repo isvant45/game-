@@ -1,0 +1,15 @@
+{
+  "name": "Bank Game",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "forwardPorts": [
+    8321
+  ],
+  "portsAttributes": {
+    "8321": {
+      "label": "Bank Game",
+      "onAutoForward": "openBrowser",
+      "protocol": "http"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/start.sh"
+}
